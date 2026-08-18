@@ -2,6 +2,12 @@
 
 Portfolio web statique destiné à présenter mon profil MIAGE, mes compétences Data / BI / SI / développement et mes principaux projets universitaires.
 
+## Accéder au site
+
+Une fois GitHub Pages activé, le portfolio sera accessible ici :
+
+👉 https://ylc26.github.io/portfolio-miage-data/
+
 ## Contenu
 
 - Page d'accueil avec présentation, compétences, projets et parcours.
