@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Communication client-serveur TCP/UDP - Yanis Louaguenouni</title>
+  <meta name="description" content="Détail du projet réseau client-serveur en C avec TCP, UDP et pthreads.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="project-page">
+    <nav class="project-nav">
+      <a class="project-brand" href="../index.html#projets"><span class="logo">YL</span> Retour au portfolio</a>
+      <a class="detail-link" href="https://github.com/ylc26/projet-reseau-tcp" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+        Voir le dépôt GitHub
+      </a>
+    </nav>
+
+    <section class="project-hero">
+      <div class="project-hero-copy">
+        <p class="project-kicker">Systèmes / Réseau</p>
+        <h1>Communication client-serveur TCP et UDP</h1>
+        <p class="project-lead">Projet pédagogique comparant deux modes de communication réseau autour d'un cas simple de réservation, avec clients, serveurs et restitution HTML.</p>
+        <div class="tag-row">
+          <span>C</span><span>Sockets</span><span>TCP</span><span>UDP</span><span>pthread</span><span>select()</span>
+        </div>
+      </div>
+      <div class="project-media">
+        <div class="visual-code" aria-hidden="true"><span>bind()</span><span>listen()</span><span>accept()</span><span>recvfrom()</span></div>
+      </div>
+    </section>
+
+    <section class="detail-grid">
+      <article class="detail-card">
+        <h2>Objectifs</h2>
+        <ul>
+          <li>Créer et configurer des sockets IPv4 en C.</li>
+          <li>Comparer TCP et UDP.</li>
+          <li>Gérer plusieurs clients TCP avec des threads POSIX.</li>
+          <li>Expérimenter un serveur UDP non bloquant avec select.</li>
+        </ul>
+      </article>
+      <article class="detail-card">
+        <h2>Architecture</h2>
+        <ul>
+          <li>Serveur TCP sur 127.0.0.1:9065.</li>
+          <li>Serveur UDP sur 127.0.0.1:9606.</li>
+          <li>Clients séparés pour les deux protocoles.</li>
+          <li>Pages HTML d'exemple pour la restitution.</li>
+        </ul>
+      </article>
+      <article class="detail-card">
+        <h2>Limites</h2>
+        <p>Le projet sert à illustrer les concepts réseau dans un environnement local. Les structures échangées et le protocole applicatif restent volontairement simples.</p>
+      </article>
+      <article class="detail-card">
+        <h2>Compétences démontrées</h2>
+        <ul>
+          <li>Programmation bas niveau en C.</li>
+          <li>Compréhension des communications réseau.</li>
+          <li>Concurrence avec pthreads.</li>
+          <li>Production de fichiers de restitution.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
