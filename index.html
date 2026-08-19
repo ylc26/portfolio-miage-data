@@ -12,11 +12,22 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="boot-active">
+  <div class="boot-screen" id="boot-screen" role="dialog" aria-label="Démarrage du portfolio">
+    <div class="boot-terminal">
+      <p><span>&gt;</span> System startup sequence initialized...</p>
+      <p><span>&gt;</span> Loading portfolio environment...</p>
+      <p><span>&gt;</span> User: Yanis Louaguenouni</p>
+      <p><span>&gt;</span> Role: Data / BI / Systèmes d'information</p>
+      <p><span>&gt;</span> Environment ready <strong>OK</strong></p>
+      <button class="boot-skip" type="button">Entrer</button>
+    </div>
+  </div>
+
   <div class="frame">
     <header class="top">
       <a class="logo" href="index.html" aria-label="Accueil">YL</a>
@@ -219,29 +230,53 @@
         </section>
 
         <section class="tab" id="parcours">
-          <h2>Parcours</h2>
-          <h3>Formation</h3>
-          <div class="timeline">
-            <article class="timeline-item">
-              <div class="timeline-date">Rentrée 2026</div>
-              <h4>Master MIAGE - Informatique Décisionnelle</h4>
-              <p>Université Paris-Saclay, Orsay. Admission en apprentissage, recherche d'une alternance de 24 mois.</p>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-date">2025 - 2026</div>
-              <h4>Licence 3 Informatique - parcours MIAGE</h4>
-              <p>Université Paris-Saclay. Approfondissement en informatique, systèmes d'information, data et projets applicatifs.</p>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-date">2023 - 2025</div>
-              <h4>Licence Informatique</h4>
-              <p>Université Paris-Saclay. Algorithmique, programmation, bases de données, réseaux et projets encadrés.</p>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-date">2022</div>
-              <h4>Baccalauréat - Mathématiques & NSI</h4>
-              <p>Cité scolaire Marie-Curie, Sceaux.</p>
-            </article>
+          <p class="terminal-kicker">&gt; parcours</p>
+          <h2>Expériences & Formation</h2>
+
+          <div class="journey-grid">
+            <section class="journey-column">
+              <h3>Expériences</h3>
+              <div class="timeline">
+                <article class="timeline-item experience-card">
+                  <div class="timeline-date">Septembre 2026 - 24 mois</div>
+                  <h4>Future alternance - Data, BI & Systèmes d'information</h4>
+                  <p>Recherche d'une mission orientée datavisualisation, reporting, tableaux de bord dynamiques, extraction, nettoyage, qualité des données et mise en valeur d'indicateurs métier.</p>
+                  <div class="tag-row compact-tags">
+                    <span>Power BI</span>
+                    <span>SQL</span>
+                    <span>Python</span>
+                    <span>KPI</span>
+                    <span>SI</span>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="journey-column">
+              <h3>Formation</h3>
+              <div class="timeline">
+                <article class="timeline-item">
+                  <div class="timeline-date">Rentrée 2026</div>
+                  <h4>Master MIAGE - Informatique Décisionnelle</h4>
+                  <p>Université Paris-Saclay, Orsay. Admission en apprentissage, recherche d'une alternance de 24 mois.</p>
+                </article>
+                <article class="timeline-item">
+                  <div class="timeline-date">2025 - 2026</div>
+                  <h4>Licence 3 Informatique - parcours MIAGE</h4>
+                  <p>Université Paris-Saclay. Approfondissement en informatique, systèmes d'information, data et projets applicatifs.</p>
+                </article>
+                <article class="timeline-item">
+                  <div class="timeline-date">2023 - 2025</div>
+                  <h4>Licence Informatique</h4>
+                  <p>Université Paris-Saclay. Algorithmique, programmation, bases de données, réseaux et projets encadrés.</p>
+                </article>
+                <article class="timeline-item">
+                  <div class="timeline-date">2022</div>
+                  <h4>Baccalauréat - Mathématiques & NSI</h4>
+                  <p>Cité scolaire Marie-Curie, Sceaux.</p>
+                </article>
+              </div>
+            </section>
           </div>
         </section>
       </main>

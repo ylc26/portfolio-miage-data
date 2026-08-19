@@ -2,6 +2,7 @@ const tabButtons = document.querySelectorAll(".tab-btn");
 const tabs = document.querySelectorAll(".tab");
 const filterButtons = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
+const bootScreen = document.getElementById("boot-screen");
 
 function showTab(tabId) {
   tabs.forEach((tab) => {
@@ -32,4 +33,18 @@ filterButtons.forEach((button) => {
 const initialHash = window.location.hash.replace("#", "");
 if (initialHash && document.getElementById(initialHash)) {
   showTab(initialHash);
+}
+
+function closeBootScreen() {
+  document.body.classList.remove("boot-active");
+}
+
+if (bootScreen) {
+  bootScreen.addEventListener("click", closeBootScreen);
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === "Escape") {
+      closeBootScreen();
+    }
+  });
 }
