@@ -41,6 +41,7 @@ function closeBootScreen() {
 
 if (bootScreen) {
   bootScreen.addEventListener("click", closeBootScreen);
+  window.setTimeout(closeBootScreen, 2500);
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Enter" || event.key === "Escape") {

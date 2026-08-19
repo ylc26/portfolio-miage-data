@@ -117,29 +117,6 @@ body:not(.boot-active) .boot-screen {
   font-size: 0.72rem;
 }
 
-.boot-skip {
-  display: block;
-  min-width: 112px;
-  min-height: 34px;
-  margin: 26px auto 0;
-  border: 1px solid rgba(0, 255, 136, 0.52);
-  border-radius: 999px;
-  background: rgba(0, 255, 136, 0.08);
-  color: var(--green);
-  cursor: pointer;
-  font: 700 0.82rem "JetBrains Mono", "Courier New", monospace;
-  text-transform: uppercase;
-  transition: background 180ms ease, box-shadow 180ms ease, transform 180ms ease;
-}
-
-.boot-skip:hover,
-.boot-skip:focus-visible {
-  background: rgba(0, 255, 136, 0.16);
-  box-shadow: var(--green-glow);
-  transform: translateY(-1px);
-  outline: none;
-}
-
 .frame {
   width: min(1260px, 100%);
   min-height: 0;
