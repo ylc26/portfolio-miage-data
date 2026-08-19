@@ -2,7 +2,7 @@ const tabButtons = document.querySelectorAll(".tab-btn");
 const tabs = document.querySelectorAll(".tab");
 const filterButtons = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
-const bootScreen = document.getElementById("boot-screen");
+const jumpButtons = document.querySelectorAll("[data-jump-tab]");
 
 function showTab(tabId) {
   tabs.forEach((tab) => {
@@ -16,6 +16,10 @@ function showTab(tabId) {
 
 tabButtons.forEach((button) => {
   button.addEventListener("click", () => showTab(button.dataset.tab));
+});
+
+jumpButtons.forEach((button) => {
+  button.addEventListener("click", () => showTab(button.dataset.jumpTab));
 });
 
 filterButtons.forEach((button) => {
@@ -33,19 +37,4 @@ filterButtons.forEach((button) => {
 const initialHash = window.location.hash.replace("#", "");
 if (initialHash && document.getElementById(initialHash)) {
   showTab(initialHash);
-}
-
-function closeBootScreen() {
-  document.body.classList.remove("boot-active");
-}
-
-if (bootScreen) {
-  bootScreen.addEventListener("click", closeBootScreen);
-  window.setTimeout(closeBootScreen, 2500);
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" || event.key === "Escape") {
-      closeBootScreen();
-    }
-  });
 }

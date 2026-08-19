@@ -16,26 +16,16 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="boot-active">
-  <div class="boot-screen" id="boot-screen" role="dialog" aria-label="Démarrage du portfolio">
-    <div class="boot-terminal">
-      <p><span>&gt;</span> System startup sequence initialized...</p>
-      <p><span>&gt;</span> Loading portfolio environment...</p>
-      <p><span>&gt;</span> User: Yanis Louaguenouni</p>
-      <p><span>&gt;</span> Role: Data / BI / Systèmes d'information</p>
-      <p><span>&gt;</span> Environment ready <strong>OK</strong></p>
-    </div>
-  </div>
-
+<body>
   <div class="frame">
     <header class="top">
       <a class="logo" href="index.html" aria-label="Accueil">YL</a>
-      <h1>Portfolio - Yanis Louaguenouni</h1>
+      <h1>Yanis Louaguenouni - Data & BI Portfolio</h1>
       <nav class="tabs" aria-label="Sections du portfolio">
-        <button class="tab-btn active" type="button" data-tab="presentation">Présentation</button>
+        <button class="tab-btn active" type="button" data-tab="presentation">Profil</button>
         <button class="tab-btn" type="button" data-tab="competences">Compétences</button>
         <button class="tab-btn" type="button" data-tab="projets">Projets</button>
-        <button class="tab-btn" type="button" data-tab="parcours">Parcours</button>
+        <button class="tab-btn" type="button" data-tab="parcours">Trajectoire</button>
       </nav>
     </header>
 
@@ -89,34 +79,70 @@
 
       <main class="content">
         <section class="tab active" id="presentation">
-          <h2>Présentation</h2>
-          <h3>Qui suis-je ?</h3>
-          <div class="card">
-            <p>Je suis étudiant en informatique, admis en Master MIAGE Informatique Décisionnelle à l'Université Paris-Saclay. Je recherche une alternance de 24 mois à partir de septembre 2026, avec un intérêt particulier pour les projets Data, Business Intelligence, systèmes d'information et développement logiciel.</p>
+          <section class="hero-dashboard">
+            <div class="hero-copy">
+              <p class="section-kicker">MIAGE - Data / BI / SI</p>
+              <h2>Transformer la donnée en décision utile.</h2>
+              <p>Étudiant admis en Master MIAGE à l'Université Paris-Saclay, je construis un profil entre Business Intelligence, systèmes d'information et développement logiciel.</p>
+              <div class="hero-actions">
+                <button class="action-btn primary" type="button" data-jump-tab="projets">Voir mes projets</button>
+                <button class="action-btn" type="button" data-jump-tab="competences">Explorer mes compétences</button>
+              </div>
+            </div>
+
+            <div class="signal-board" aria-label="Synthèse du profil">
+              <div class="signal-header">
+                <span>Profil cible</span>
+                <strong>Data / BI / SI</strong>
+              </div>
+              <div class="signal-visual" aria-hidden="true">
+                <span class="signal-line line-a"></span>
+                <span class="signal-line line-b"></span>
+                <span class="signal-line line-c"></span>
+                <span class="signal-node node-a"></span>
+                <span class="signal-node node-b"></span>
+                <span class="signal-node node-c"></span>
+              </div>
+              <div class="metric-grid">
+                <div><strong>24 mois</strong><span>Alternance visée</span></div>
+                <div><strong>2026</strong><span>Master MIAGE</span></div>
+                <div><strong>BI</strong><span>Reporting & KPI</span></div>
+                <div><strong>SI</strong><span>Vision métier</span></div>
+              </div>
+            </div>
+          </section>
+
+          <div class="card profile-statement">
+            <p>Je recherche une alternance où je pourrai contribuer à des sujets concrets : reporting, automatisation, analyse de données, développement d'outils internes, modélisation de bases et amélioration de processus métier.</p>
           </div>
 
-          <h3>Positionnement</h3>
+          <h3>Axes de valeur</h3>
           <div class="focus-grid">
             <article class="focus-card">
-              <span>01</span>
+              <span>Data fiable</span>
               <h4>Data & décisionnel</h4>
               <p>Construire des bases, extraire des données, suivre des KPI et produire des tableaux de bord lisibles.</p>
             </article>
             <article class="focus-card">
-              <span>02</span>
+              <span>Vision métier</span>
               <h4>Systèmes d'information</h4>
               <p>Comprendre les besoins métier, modéliser les données et organiser des flux applicatifs cohérents.</p>
             </article>
             <article class="focus-card">
-              <span>03</span>
+              <span>Produit concret</span>
               <h4>Développement</h4>
               <p>Développer des applications en Java, C, Python ou web, avec une attention portée à la structure du code.</p>
             </article>
           </div>
 
-          <h3>Recherche d'alternance</h3>
-          <div class="card highlight">
-            <p>Je vise une alternance où je pourrai contribuer à des sujets concrets : reporting, automatisation, analyse de données, développement d'outils internes, modélisation de bases et amélioration de processus métier.</p>
+          <div class="pipeline-card">
+            <h3>Ma logique de travail</h3>
+            <div class="pipeline">
+              <article><span>01</span><strong>Comprendre</strong><p>Besoin métier, données disponibles, indicateurs utiles.</p></article>
+              <article><span>02</span><strong>Structurer</strong><p>Modèle relationnel, requêtes SQL, nettoyage, qualité.</p></article>
+              <article><span>03</span><strong>Visualiser</strong><p>Excel, Power BI, KPI, tableaux de bord et reporting.</p></article>
+              <article><span>04</span><strong>Améliorer</strong><p>Automatisation, outils internes et suivi de performance.</p></article>
+            </div>
           </div>
         </section>
 
@@ -229,7 +255,7 @@
         </section>
 
         <section class="tab" id="parcours">
-          <p class="terminal-kicker">&gt; parcours</p>
+          <p class="section-kicker">Trajectoire</p>
           <h2>Expériences & Formation</h2>
 
           <div class="journey-grid">
