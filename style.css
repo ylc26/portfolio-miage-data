@@ -411,6 +411,11 @@ a {
   object-fit: contain;
 }
 
+.skill-icon.ajax-logo img {
+  width: 34px;
+  height: 18px;
+}
+
 .skill-card > span:not(.skill-icon) {
   font-size: 0.74rem;
   font-weight: 800;
@@ -856,6 +861,11 @@ a {
   .skill-icon img {
     width: 22px;
     height: 22px;
+  }
+
+  .skill-icon.ajax-logo img {
+    width: 28px;
+    height: 15px;
   }
 
   .skill-card > span:not(.skill-icon) {
