@@ -374,13 +374,13 @@ a {
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
   gap: 9px;
   margin-bottom: 12px;
 }
 
 .skills-grid.compact {
-  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
 }
 
 .skill-card {
@@ -392,27 +392,29 @@ a {
   text-align: center;
 }
 
-.skill-card i,
-.text-icon {
-  justify-self: center;
-  font-size: 1.34rem;
-}
-
-.text-icon {
+.skill-icon {
   display: grid;
   place-items: center;
-  width: 36px;
-  height: 30px;
+  justify-self: center;
+  width: 42px;
+  height: 32px;
   border-radius: var(--radius);
   background: rgba(47, 140, 255, 0.14);
   color: var(--cyan);
-  font-size: 0.75rem;
-  font-weight: 800;
+  line-height: 1;
 }
 
-.skill-card span:not(.text-icon) {
+.skill-icon img {
+  width: 26px;
+  height: 26px;
+  display: block;
+  object-fit: contain;
+}
+
+.skill-card > span:not(.skill-icon) {
   font-size: 0.74rem;
   font-weight: 800;
+  line-height: 1.15;
 }
 
 .skill-bar {
@@ -846,18 +848,17 @@ a {
     padding: 6px;
   }
 
-  .skill-card i,
-  .text-icon {
-    font-size: 1.08rem;
+  .skill-icon {
+    width: 34px;
+    height: 24px;
   }
 
-  .text-icon {
-    width: 30px;
+  .skill-icon img {
+    width: 22px;
     height: 22px;
-    font-size: 0.65rem;
   }
 
-  .skill-card span:not(.text-icon) {
+  .skill-card > span:not(.skill-icon) {
     font-size: 0.68rem;
   }
 
