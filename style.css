@@ -5,7 +5,7 @@
   --panel-2: #1a222d;
   --text: #f5f7fb;
   --muted: #aeb9c9;
-  --line: #2b3544;
+  --line: #38465a;
   --blue: #2f8cff;
   --cyan: #25d0c8;
   --green: #34d399;
@@ -26,13 +26,14 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
+  padding: 4px;
   background:
     linear-gradient(180deg, rgba(47, 140, 255, 0.1), transparent 430px),
     var(--bg);
   color: var(--text);
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 15px;
-  line-height: 1.55;
+  font-size: 14px;
+  line-height: 1.45;
 }
 
 a {
@@ -45,12 +46,12 @@ a {
 }
 
 .frame {
-  width: min(1380px, calc(100% - 18px));
-  min-height: calc(100vh - 18px);
-  margin: 9px auto;
+  width: min(1260px, 100%);
+  min-height: calc(100vh - 8px);
+  margin: 0 auto;
   overflow: hidden;
   background: rgba(16, 21, 28, 0.96);
-  border: 1px solid rgba(47, 140, 255, 0.3);
+  border: 1px solid rgba(47, 140, 255, 0.52);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
@@ -59,8 +60,8 @@ a {
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
-  gap: 18px;
-  padding: 22px 34px;
+  gap: 16px;
+  padding: 14px 28px;
   border-bottom: 1px solid var(--line);
   background: rgba(13, 17, 23, 0.82);
 }
@@ -68,8 +69,8 @@ a {
 .logo {
   display: grid;
   place-items: center;
-  width: 46px;
-  height: 46px;
+  width: 40px;
+  height: 40px;
   border-radius: var(--radius);
   background: linear-gradient(135deg, var(--blue), #1e4fc5);
   box-shadow: 0 8px 20px rgba(47, 140, 255, 0.38);
@@ -81,28 +82,28 @@ a {
 .top h1 {
   margin: 0;
   text-align: center;
-  font-size: 1.45rem;
+  font-size: 1.32rem;
 }
 
 .tabs,
 .filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
 }
 
 .tab-btn,
 .filter-btn {
-  min-height: 34px;
+  min-height: 30px;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: transparent;
   color: var(--muted);
   cursor: pointer;
   font: inherit;
-  font-size: 0.86rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  padding: 0 15px;
+  padding: 0 13px;
   transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
 }
 
@@ -117,16 +118,16 @@ a {
 
 .layout {
   display: grid;
-  grid-template-columns: 300px minmax(0, 1fr);
-  gap: 32px;
-  padding: 32px;
+  grid-template-columns: 272px minmax(0, 1fr);
+  gap: 24px;
+  padding: 22px 28px;
 }
 
 .profile {
   align-self: start;
   position: sticky;
-  top: 18px;
-  padding: 24px;
+  top: 12px;
+  padding: 18px;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -136,22 +137,22 @@ a {
 .avatar {
   display: grid;
   place-items: center;
-  width: 132px;
-  height: 132px;
-  margin: 0 auto 18px;
+  width: 98px;
+  height: 98px;
+  margin: 0 auto 14px;
   border: 3px solid var(--blue);
   border-radius: 50%;
   background:
     linear-gradient(135deg, rgba(37, 208, 200, 0.25), rgba(47, 140, 255, 0.22)),
     #101722;
   color: var(--text);
-  font-size: 2.1rem;
+  font-size: 1.8rem;
   font-weight: 800;
 }
 
 .profile strong {
   display: block;
-  font-size: 1.35rem;
+  font-size: 1.2rem;
 }
 
 .muted {
@@ -161,9 +162,9 @@ a {
 .availability-badge {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin: 20px 0 14px;
-  padding: 13px;
+  gap: 10px;
+  margin: 14px 0 10px;
+  padding: 10px;
   border: 1px solid rgba(52, 211, 153, 0.34);
   border-radius: var(--radius);
   background: rgba(52, 211, 153, 0.1);
@@ -171,8 +172,8 @@ a {
 }
 
 .pulse-dot {
-  width: 11px;
-  height: 11px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
   background: var(--green);
   box-shadow: 0 0 0 8px rgba(52, 211, 153, 0.09);
@@ -187,38 +188,38 @@ a {
 .availability-sub,
 .profile-facts span {
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: 0.75rem;
 }
 
 .profile-facts {
   display: grid;
-  gap: 8px;
-  margin: 16px 0;
+  gap: 7px;
+  margin: 12px 0;
 }
 
 .profile-facts span {
-  padding: 8px;
+  padding: 7px;
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: var(--radius);
   background: rgba(255, 255, 255, 0.03);
 }
 
 .contact-card {
-  margin-top: 20px;
-  padding: 16px;
+  margin-top: 16px;
+  padding: 14px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: rgba(255, 255, 255, 0.03);
 }
 
 .contact-card h2 {
-  margin: 0 0 12px;
+  margin: 0 0 10px;
   font-size: 0.95rem;
 }
 
 .contact-links {
   display: grid;
-  gap: 9px;
+  gap: 8px;
 }
 
 .contact-links a,
@@ -227,16 +228,29 @@ a {
   display: flex;
   align-items: center;
   gap: 10px;
-  min-height: 38px;
-  padding: 9px 11px;
+  min-height: 34px;
+  padding: 7px 10px;
   border: 1px solid transparent;
   border-radius: var(--radius);
   background: rgba(255, 255, 255, 0.04);
   color: var(--text);
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 700;
   text-decoration: none;
   transition: border-color 180ms ease, background 180ms ease;
+}
+
+.profile,
+.availability-badge,
+.profile-facts span,
+.contact-card,
+.contact-links a,
+.detail-link,
+.doc-card,
+.project-nav,
+.project-hero-copy,
+.project-media {
+  box-shadow: inset 0 -1px 0 rgba(174, 185, 201, 0.22);
 }
 
 .contact-links a:hover,
@@ -279,14 +293,14 @@ a {
 .tab h2,
 .project-page h1 {
   margin: 0 0 8px;
-  font-size: 1.6rem;
+  font-size: 1.45rem;
   line-height: 1.2;
 }
 
 .tab h3,
 .project-page h2 {
-  margin: 22px 0 12px;
-  font-size: 1.1rem;
+  margin: 16px 0 9px;
+  font-size: 1rem;
 }
 
 .card,
@@ -298,10 +312,11 @@ a {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--panel);
+  box-shadow: inset 0 -1px 0 rgba(174, 185, 201, 0.22);
 }
 
 .card {
-  padding: 20px;
+  padding: 16px;
 }
 
 .highlight {
@@ -316,11 +331,11 @@ a {
 .focus-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: 12px;
 }
 
 .focus-card {
-  padding: 18px;
+  padding: 15px;
 }
 
 .focus-card span {
@@ -330,8 +345,8 @@ a {
 
 .focus-card h4,
 .timeline-item h4 {
-  margin: 8px 0;
-  font-size: 1rem;
+  margin: 6px 0;
+  font-size: 0.95rem;
 }
 
 .focus-card p,
@@ -343,60 +358,60 @@ a {
 }
 
 .section-intro {
-  margin: 0 0 24px;
+  margin: 0 0 16px;
 }
 
 .skill-category-title {
   color: var(--blue);
   border-left: 3px solid var(--blue);
-  padding-left: 10px;
+  padding-left: 9px;
 }
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 14px;
-  margin-bottom: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 9px;
+  margin-bottom: 12px;
 }
 
 .skills-grid.compact {
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
 }
 
 .skill-card {
   display: grid;
-  grid-template-rows: 45px auto auto;
+  grid-template-rows: 30px auto auto;
   align-items: center;
-  min-height: 112px;
-  padding: 14px;
+  min-height: 76px;
+  padding: 8px;
   text-align: center;
 }
 
 .skill-card i,
 .text-icon {
   justify-self: center;
-  font-size: 2rem;
+  font-size: 1.34rem;
 }
 
 .text-icon {
   display: grid;
   place-items: center;
-  width: 42px;
-  height: 42px;
+  width: 36px;
+  height: 30px;
   border-radius: var(--radius);
   background: rgba(47, 140, 255, 0.14);
   color: var(--cyan);
-  font-size: 0.9rem;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
 .skill-card span:not(.text-icon) {
-  font-size: 0.85rem;
+  font-size: 0.74rem;
   font-weight: 800;
 }
 
 .skill-bar {
-  height: 6px;
+  height: 5px;
   overflow: hidden;
   border-radius: 999px;
   background: #2b3340;
@@ -410,19 +425,19 @@ a {
 }
 
 .filters {
-  margin: 16px 0 22px;
+  margin: 12px 0 16px;
 }
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
 }
 
 .project-card {
   display: block;
-  min-height: 285px;
-  padding: 0 0 16px;
+  min-height: 188px;
+  padding: 0 0 10px;
   overflow: hidden;
   text-decoration: none;
   transition: transform 180ms ease, border-color 180ms ease;
@@ -440,7 +455,7 @@ a {
 .project-card img,
 .visual-code {
   width: 100%;
-  height: 176px;
+  height: 110px;
   object-fit: cover;
   object-position: top center;
   border-bottom: 1px solid var(--line);
@@ -450,24 +465,24 @@ a {
 .project-card strong,
 .project-card span {
   display: block;
-  padding: 0 16px;
+  padding: 0 13px;
 }
 
 .project-card strong {
-  margin-top: 13px;
-  font-size: 0.98rem;
+  margin-top: 8px;
+  font-size: 0.84rem;
 }
 
 .project-card span {
-  margin-top: 5px;
-  font-size: 0.86rem;
+  margin-top: 3px;
+  font-size: 0.74rem;
 }
 
 .visual-code {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 10px;
-  padding: 18px;
+  gap: 8px;
+  padding: 12px;
 }
 
 .visual-code span {
@@ -485,8 +500,8 @@ a {
 .timeline {
   position: relative;
   display: grid;
-  gap: 16px;
-  padding-left: 28px;
+  gap: 12px;
+  padding-left: 26px;
 }
 
 .timeline::before {
@@ -501,7 +516,7 @@ a {
 
 .timeline-item {
   position: relative;
-  padding: 16px 18px;
+  padding: 13px 16px;
 }
 
 .timeline-item::before {
@@ -525,12 +540,12 @@ a {
 .document-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
+  gap: 12px;
 }
 
 .doc-card {
   align-items: flex-start;
-  min-height: 90px;
+  min-height: 78px;
 }
 
 .doc-card span {
@@ -551,7 +566,7 @@ a {
 .project-page {
   width: min(1120px, calc(100% - 24px));
   margin: 0 auto;
-  padding: 24px 0 54px;
+  padding: 16px 0 34px;
 }
 
 .project-nav {
@@ -559,8 +574,8 @@ a {
   justify-content: space-between;
   gap: 16px;
   align-items: center;
-  margin-bottom: 18px;
-  padding: 12px;
+  margin-bottom: 14px;
+  padding: 10px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
@@ -581,7 +596,7 @@ a {
 .project-hero {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(330px, 1.05fr);
-  gap: 22px;
+  gap: 16px;
   align-items: stretch;
 }
 
@@ -594,7 +609,7 @@ a {
 }
 
 .project-hero-copy {
-  padding: 28px;
+  padding: 22px;
 }
 
 .project-kicker {
@@ -607,18 +622,18 @@ a {
 
 .project-lead {
   color: var(--muted);
-  font-size: 1rem;
+  font-size: 0.95rem;
 }
 
 .tag-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 18px;
+  gap: 7px;
+  margin-top: 14px;
 }
 
 .tag-row span {
-  padding: 7px 9px;
+  padding: 6px 8px;
   border: 1px solid rgba(255, 255, 255, 0.09);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.05);
@@ -634,7 +649,7 @@ a {
 .project-media img {
   width: 100%;
   height: 100%;
-  min-height: 340px;
+  min-height: 300px;
   object-fit: cover;
   object-position: top center;
   display: block;
@@ -642,19 +657,19 @@ a {
 
 .project-media .visual-code {
   height: 100%;
-  min-height: 340px;
+  min-height: 300px;
   border-bottom: 0;
 }
 
 .detail-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 22px;
+  gap: 14px;
+  margin-top: 16px;
 }
 
 .detail-card {
-  padding: 20px;
+  padding: 16px;
 }
 
 .detail-card h2 {
@@ -667,11 +682,235 @@ a {
 }
 
 .detail-card li + li {
-  margin-top: 8px;
+  margin-top: 6px;
 }
 
 .wide {
   grid-column: 1 / -1;
+}
+
+@media (min-width: 981px) and (max-height: 820px) {
+  body {
+    font-size: 13px;
+    line-height: 1.36;
+  }
+
+  .top {
+    padding: 9px 24px;
+  }
+
+  .logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .top h1 {
+    font-size: 1.2rem;
+  }
+
+  .tab-btn,
+  .filter-btn {
+    min-height: 28px;
+    padding: 0 11px;
+    font-size: 0.76rem;
+  }
+
+  .layout {
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 20px;
+    padding: 14px 24px;
+  }
+
+  .profile {
+    padding: 12px;
+  }
+
+  .avatar {
+    width: 74px;
+    height: 74px;
+    margin-bottom: 8px;
+    border-width: 2px;
+    font-size: 1.42rem;
+  }
+
+  .profile strong {
+    font-size: 1.08rem;
+  }
+
+  .profile > .muted {
+    margin: 7px auto 0;
+  }
+
+  .availability-badge {
+    gap: 8px;
+    margin: 10px 0 8px;
+    padding: 8px;
+  }
+
+  .availability-label {
+    font-size: 0.78rem;
+  }
+
+  .availability-sub,
+  .profile-facts span {
+    font-size: 0.68rem;
+  }
+
+  .profile-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    margin: 8px 0;
+  }
+
+  .profile-facts span {
+    display: grid;
+    place-items: center;
+    min-height: 28px;
+    padding: 5px;
+  }
+
+  .contact-card {
+    margin-top: 10px;
+    padding: 10px;
+  }
+
+  .contact-card h2 {
+    margin-bottom: 7px;
+    font-size: 0.86rem;
+  }
+
+  .contact-links {
+    gap: 6px;
+  }
+
+  .contact-links a,
+  .detail-link,
+  .doc-card {
+    min-height: 28px;
+    padding: 5px 8px;
+    font-size: 0.72rem;
+  }
+
+  .contact-links svg,
+  .detail-link svg,
+  .project-page svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .tab h2,
+  .project-page h1 {
+    font-size: 1.32rem;
+  }
+
+  .tab h3,
+  .project-page h2 {
+    margin: 12px 0 7px;
+    font-size: 0.94rem;
+  }
+
+  .card {
+    padding: 13px;
+  }
+
+  .focus-grid {
+    gap: 10px;
+  }
+
+  .focus-card {
+    padding: 12px;
+  }
+
+  .focus-card h4,
+  .timeline-item h4 {
+    margin: 5px 0;
+  }
+
+  .section-intro {
+    margin-bottom: 10px;
+  }
+
+  .skills-grid {
+    gap: 7px;
+    margin-bottom: 8px;
+  }
+
+  .skill-card {
+    grid-template-rows: 22px auto auto;
+    min-height: 64px;
+    padding: 6px;
+  }
+
+  .skill-card i,
+  .text-icon {
+    font-size: 1.08rem;
+  }
+
+  .text-icon {
+    width: 30px;
+    height: 22px;
+    font-size: 0.65rem;
+  }
+
+  .skill-card span:not(.text-icon) {
+    font-size: 0.68rem;
+  }
+
+  .skill-bar {
+    height: 4px;
+  }
+
+  .filters {
+    margin: 10px 0 12px;
+  }
+
+  .projects-grid {
+    gap: 10px;
+  }
+
+  .project-card {
+    min-height: 164px;
+    padding-bottom: 8px;
+  }
+
+  .project-card img,
+  .visual-code {
+    height: 94px;
+  }
+
+  .project-card strong,
+  .project-card span {
+    padding: 0 10px;
+  }
+
+  .project-card strong {
+    margin-top: 7px;
+    font-size: 0.78rem;
+  }
+
+  .project-card span {
+    font-size: 0.68rem;
+  }
+
+  .timeline {
+    gap: 10px;
+  }
+
+  .timeline-item {
+    padding: 9px 12px;
+  }
+
+  .timeline-item::before {
+    top: 14px;
+  }
+
+  .document-grid {
+    gap: 10px;
+  }
+
+  .doc-card {
+    min-height: 62px;
+  }
 }
 
 @media (max-width: 980px) {
@@ -701,8 +940,8 @@ a {
 
 @media (max-width: 720px) {
   .frame {
-    width: calc(100% - 8px);
-    margin: 4px auto;
+    width: 100%;
+    margin: 0 auto;
   }
 
   .top,
