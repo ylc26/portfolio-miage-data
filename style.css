@@ -47,7 +47,7 @@ a {
 
 .frame {
   width: min(1260px, 100%);
-  min-height: calc(100vh - 8px);
+  min-height: 0;
   margin: 0 auto;
   overflow: hidden;
   background: rgba(16, 21, 28, 0.96);
@@ -120,14 +120,15 @@ a {
   display: grid;
   grid-template-columns: 272px minmax(0, 1fr);
   gap: 24px;
-  padding: 22px 28px;
+  align-items: start;
+  padding: 18px 28px;
 }
 
 .profile {
   align-self: start;
   position: sticky;
   top: 12px;
-  padding: 18px;
+  padding: 16px;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -137,9 +138,9 @@ a {
 .avatar {
   display: grid;
   place-items: center;
-  width: 98px;
-  height: 98px;
-  margin: 0 auto 14px;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 12px;
   border: 3px solid var(--blue);
   border-radius: 50%;
   background:
@@ -163,7 +164,7 @@ a {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin: 14px 0 10px;
+  margin: 12px 0 9px;
   padding: 10px;
   border: 1px solid rgba(52, 211, 153, 0.34);
   border-radius: var(--radius);
@@ -193,11 +194,15 @@ a {
 
 .profile-facts {
   display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 7px;
-  margin: 12px 0;
+  margin: 10px 0;
 }
 
 .profile-facts span {
+  display: grid;
+  place-items: center;
+  min-height: 32px;
   padding: 7px;
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: var(--radius);
@@ -205,8 +210,8 @@ a {
 }
 
 .contact-card {
-  margin-top: 16px;
-  padding: 14px;
+  margin-top: 12px;
+  padding: 12px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: rgba(255, 255, 255, 0.03);
@@ -718,11 +723,11 @@ a {
   .layout {
     grid-template-columns: 250px minmax(0, 1fr);
     gap: 20px;
-    padding: 14px 24px;
+    padding: 12px 24px;
   }
 
   .profile {
-    padding: 12px;
+    padding: 11px;
   }
 
   .avatar {
@@ -743,7 +748,7 @@ a {
 
   .availability-badge {
     gap: 8px;
-    margin: 10px 0 8px;
+    margin: 8px 0 7px;
     padding: 8px;
   }
 
@@ -759,7 +764,7 @@ a {
   .profile-facts {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px;
-    margin: 8px 0;
+    margin: 7px 0;
   }
 
   .profile-facts span {
@@ -770,7 +775,7 @@ a {
   }
 
   .contact-card {
-    margin-top: 10px;
+    margin-top: 8px;
     padding: 10px;
   }
 
